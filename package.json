@@ -1,0 +1,18 @@
+{
+  "name": "receipt-arcade",
+  "version": "0.1.0",
+  "description": "GitHub therapy for chaotic creatives.",
+  "type": "module",
+  "bin": {
+    "receipt-arcade": "./bin/cli.js"
+  },
+  "scripts": {
+    "verify-voice": "node scripts/verify-voice.js",
+    "prepublishOnly": "npm run verify-voice"
+  },
+  "files": ["bin", "src", "scripts", "README.md"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
